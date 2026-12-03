@@ -1,5 +1,7 @@
 # Restful API
 
+**Try it:** [gilbertanderson.com/restfulapi](https://gilbertanderson.com/restfulapi/) is a playground that runs the same rules as these controllers in your browser. The endpoints are described in [docs/openapi.json](docs/openapi.json) (OpenAPI 3.1).
+
 This repo holds my WDDE 480 Project 4 (UMGC Advanced JavaScript), an Express API that reads and writes training resources in MongoDB Atlas, and it is really the payoff of the first three projects. Project 1 served the same five resources from a hardcoded file, Project 2 rendered them through Express with the MVC pattern, and Project 3 moved them into an Atlas database, so this project connects that database to Express and adds full create, read, update and delete over HTTP.
 
 ## What I built
